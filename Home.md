@@ -13,8 +13,8 @@
 * [Bug reporting](https://github.com/owaes/owaes/issues)
 
 ##3. Documentation
-* [Everything you ever wanted to know about the database](documentations/OWAES-Database.pdf)
-* [Website file structure](documentations/OWAES-Structure.pdf)
-* [Git scenario's with screenshots](documentations/git-doc.pdf)
+* [Everything you ever wanted to know about the database (pdf)](documentations/OWAES-Database.pdf)
+* [Website file structure (pdf)](documentations/OWAES-Structure.pdf)
+* [Git scenario's with screenshots (pdf)](documentations/git-doc.pdf)
 
 More information at [info.owaes.org](http://info.owaes.org/).
