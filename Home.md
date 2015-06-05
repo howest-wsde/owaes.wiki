@@ -1,10 +1,10 @@
 #Welcome to the OWAES wiki
 
 ##About the project and the platform
-* [What](What)
-* [Who](Who)
-* [Goal](Goal)
-* [Partners](Partners)
+* [1.1 What](What)
+* [1.2 Who](Who)
+* [1.3 Goal](Goal)
+* [1.4 Partners](Partners)
 
 ##Working on OWAES
 * [Getting started](Basis)
