@@ -4,7 +4,6 @@
 * [What](1.1 What)
 * [Who](1.2 Who)
 * [Goal](1.3 Goal)
-* [Partners](1.4 Partners)
 
 ##2. Working on OWAES
 * [Getting started](2.1 Basis)
