@@ -1,19 +1,19 @@
 #Welcome to the OWAES wiki
 
-##About the project and the platform
-* [1.1 What](What)
-* [1.2 Who](Who)
-* [1.3 Goal](Goal)
-* [1.4 Partners](Partners)
+##1. About the project and the platform
+* [What](1.1 What)
+* [Who](1.2 Who)
+* [Goal](1.3 Goal)
+* [Partners](1.4 Partners)
 
-##Working on OWAES
-* [Getting started](Basis)
-* [Setting up a development environment](Setting-up-a-development-environment)
-* [Using Git](using-git)
-* [Reporting a bug](https://github.com/owaes/owaes/issues)
-* [Contributing](Contributing)
+##2. Working on OWAES
+* [Getting started](2.1 Basis)
+* [Setting up a development environment](2.2 Setting-up-a-development-environment)
+* [Using Git](2.3 Using-git)
+* [Contributing](2.4 Contributing)
+* [Bug reporting](https://github.com/owaes/owaes/issues)
 
-## Documentation
+##3. Documentation
 * [Everything you ever wanted to know about the database](documentations/OWAES-Database.pdf)
 * [Website file structure](documentations/OWAES-Structure.pdf)
 * [Git scenario's with screenshots](documentations/git-doc.pdf)
