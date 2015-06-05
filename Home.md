@@ -1,8 +1,8 @@
 #Welcome to the OWAES wiki
 
 ##1. About the project and the platform
-* [What](1.1-What-is-Owaes?)
-* [Who](1.2 Who is behind the project?)
+* [What](1.1-What-is-OWAES%3F)
+* [Who](1.2-Who-is-behind-the-project%3F)
 * [Goal](1.3 Goal)
 
 ##2. Working on OWAES
