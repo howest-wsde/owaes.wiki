@@ -2,7 +2,7 @@
 
 ##1. About the project and the platform
 * [What](1.1 What)
-* [Who](1.2 Who)
+* [Who](1.2 Who is behind the project?)
 * [Goal](1.3 Goal)
 
 ##2. Working on OWAES
