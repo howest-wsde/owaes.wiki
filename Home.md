@@ -43,4 +43,4 @@ You can contribute by forking OWAES and sending pull requests afterwards.
 * [Website file structure](documentations/OWAES-Structure.pdf)
 * [Git scenario's with screenshots](documentations/git-doc.pdf)
 
-More information at [FAQ](*).
+More information at [info.owaes](http://info.owaes.org/).
