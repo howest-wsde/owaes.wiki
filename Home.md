@@ -12,6 +12,7 @@
 * [Using Git](using-git)
 * [Reporting a bug](https://github.com/owaes/owaes/issues)
 * [Contributing](Contributing)
-* [Documentation](Documentation)
+
+## Documentation
 
 More information at [info.owaes.org](http://info.owaes.org/).
