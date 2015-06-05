@@ -1,13 +1,13 @@
 #Welcome to the OWAES wiki!
 ##What is OWAES?
-OWAES is a social platform to help job seekers who have difficulties in finding a new job and students who wants to work during their free time.
+OWAES is a social platform to help job seekers who have difficulties in finding a new job and students who want to gain first time work experience and on the job training.
 The platform uses gamification to make finding offers more attractive.
-You can also promote yourself by uploading work experiences and projects on your profile page. Because OWAES want you to make a portfolio to introduce you to the labor market.
+You can also promote yourself by uploading work experiences and projects on your profile page. OWAES is all about building a portfolio to eventually score better in the labour market.
 
-Important!
-The platform uses a complementary currency system only usable on the platform and cannot be converted.
-You earn credits by completing work offers and by renting rooms or equipment.
-You can spend your credits on courses and by hiring rooms or equipment.
+****Important!****
+* The platform uses a complementary currency system only usable on the platform that cannot be converted into regular currencies (Euros, Dollars, ...)
+* You earn credits by completing work offers and by sharing infrastructure or equipment.
+* You can spend your credits on courses and by utilizing rooms or equipment.
 
 * [Who](Who)
 * [Goal](Goal)
