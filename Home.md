@@ -8,6 +8,7 @@
 ##2. Working on OWAES
 * [Getting started](2.1 Basis)
 * [Setting up a development environment](2.2 Setting-up-a-development-environment)
+* [Hosting your own OWAES](2.2b Hosting your own OWAES (Dutch))
 * [Using Git](2.3 Using-git)
 * [Contributing](2.4 Contributing)
 * [Bug reporting](https://github.com/owaes/owaes/issues)
